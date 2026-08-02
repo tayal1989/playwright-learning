@@ -1,11 +1,11 @@
 {
   "name": "playwright-demo-project",
   "version": "1.0.0",
-  "description": "",
+  "description": "For learning playwright",
   "main": "index.js",
   "scripts": {},
   "keywords": [],
-  "author": "",
+  "author": "Vishal Agarwal",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
